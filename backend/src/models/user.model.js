@@ -11,7 +11,7 @@ const userSchema = new mongoose.Schema(
       maxlength: 30,
     },
     email: {
-      type: email,
+      type: String,
       trim: true,
       lowercase: true,
       required: true,
@@ -36,6 +36,6 @@ const userSchema = new mongoose.Schema(
   },
 );
 
-const user = mongoose.model("User", userSchema);
+const User = mongoose.model("User", userSchema);
 
-export default user;
+export default User;
